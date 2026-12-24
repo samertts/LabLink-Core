@@ -94,7 +94,11 @@ make smoke
 
 ## Project Manager Blueprint
 
-See `docs/PROJECT_DIRECTOR_PLAN.md` for the world-class rollout strategy and research references.
+See `docs/PROJECT_DIRECTOR_PLAN.md` for the rollout strategy and research references.
+
+## GULA LIS Integration
+
+See [GULA LIS Integration Boundary](docs/GULA_LIS_INTEGRATION_BOUNDARY.md) for the separation between analyzer transport/raw messages and clinical result authority. No live device activation is implied.
 
 ## Desktop Production Runtime
 
